@@ -67,7 +67,7 @@ class Classifier(object):
         """
         Public: Guess language of data.
 
-        db        - Hash of classifer tokens database.
+        db        - Hash of classifier tokens database.
         data      - Array of tokens or String data to analyze.
         languages - Array of language name Strings to restrict to.
 
@@ -112,7 +112,7 @@ class Classifier(object):
 
     def tokens_probability(self, tokens, language):
         """
-        Internal: Probably of set of tokens in a language occuring - P(D | C)
+        Internal: Probability of set of tokens in a language occurring - P(D | C)
 
         tokens   - Array of String tokens.
         language - Language to check.
@@ -124,7 +124,7 @@ class Classifier(object):
 
     def token_probability(self, token, language=''):
         """
-        Internal: Probably of token in language occuring - P(F | C)
+        Internal: Probability of token in language occurring - P(F | C)
 
         token    - String token.
         language - Language to check.
@@ -139,7 +139,7 @@ class Classifier(object):
 
     def language_probability(self, language):
         """
-        Internal: Probably of a language occuring - P(C)
+        Internal: Probability of a language occurring - P(C)
 
         language - Language to check.
 
