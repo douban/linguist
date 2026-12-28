@@ -172,7 +172,7 @@ class Tokenizer(object):
           extract_shebang("#!/usr/bin/env node")
           # => "node"
 
-        Returns String token or nil it couldn't be parsed.
+        Returns String token or nil if it couldn't be parsed.
         """
         s = StringScanner(data)
         path = s.scan(REGEX_SHEBANG_FULL)
